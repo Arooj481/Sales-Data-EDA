@@ -17,7 +17,7 @@ The analysis focuses on understanding sales, profit, quantity, discounts, produc
 
 The main objective is to identify useful business patterns, investigate unexpected results, and provide recommendations that can help the retail company improve its performance.
 
-Python libraries such as Pandas, NumPy, Matplotlib, and Seaborn were used for data analysis and visualization in Google Colab.
+Python libraries such as Pandas, NumPy, Matplotlib, and Seaborn were used for data analysis and visualization in jupyter.
 
 ## 2. Business Questions
 
